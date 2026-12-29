@@ -21,7 +21,7 @@ Built for **developers, students, researchers, and desk workers** who want to bu
 
 - **Instant Dual-Skin Disguise (`Esc`)**: One keystroke switches seamlessly between a warm **16-bit Forest Post Office** game and an authentic **Office-style Macro Research Report** (`Document 1 / 2` themes) — hard-muting audio, hiding the virtual keyboard, and updating the tab title and favicon.
 - **Playable in Any Browser**: Works on Windows, macOS, and Linux right from the live web demo with zero install. The first visit opens directly into the pixel post cabin (add `?mode=office` to always open straight into report mode).
-- **Real-World Corpus Progression**: 7 stations / 35 levels scale orthogonally from home-row drills (`asdfjkl;`) to full alphabet, short sentences, weak keys (`j/z/q/x/k`), long-form essays (peer review, urban streets, railroads), dialogue punctuation, and data sheets (invoices, FX closes, `api-gateway` ops logs, cloud cost memos).
+- **Cohesive Campaign + Bonus Real-World Archive**: 7 stations / 35 mainline levels stay completely in-world — scaling orthogonally from home-row drills (`asdfjkl;`) to bridge toolbox notes (`j/z/q/x/k`), foggy lighthouse letters (550–900 char endurance), lively market banter (dialogue punctuation), and clocktower repair logs / postage bills / stamp inventories (digits & symbols). Ready for denser prose? Switch to the 100 built-in finance research briefs or import your own docs.
 - **Anti-Memorization Analytics**: Tracks **first-try accuracy** (backspaces never erase initial mistakes), **paired repeat WPM gap**, last-24-runs trend, Top 10 error keys, Top 8 error bigrams, and `Shift` miss rate.
 - **B-Mode Custom Text Workbench**: Paste your own articles, papers, or docs (or load UTF-8 `.txt` / `.md` files). Includes lossless typographic normalization, optional Markdown stripping, explicit non-ASCII detection with 3 one-click fixes, abbreviation-safe sentence chunking (`Short` / `Medium` / `Long`), inline editing (split at cursor / merge / delete), and JSON backup import/export.
 
@@ -101,7 +101,7 @@ npm run desktop:pack   # Windows x64 NSIS installer (release/)
 
 - **零延迟双皮肤伪装（`Esc`）**：在 **16-bit 森林邮局** 与拟真 **办公文档模式（外观 1 / 2）** 之间瞬时切换，切回文档自动硬静音、隐藏虚拟键盘，并同步替换标签页标题与图标。
 - **浏览器即开即玩（跨平台）**：网页版兼容 Windows / macOS / Linux，零安装打开即可体验；首次访问直接进入森林邮局木屋开屏（添加 `?mode=office` 可默认直达伪装报告）。
-- **渐进式 7 阶 35 关 + 真实场景语料**：从基准行（`asdfjkl;`）、全字母短词、简单短句、弱频字母（`j/z/q/x/k`），一路过渡到长篇论证（铁路标准时、同行评议）、高密度对话标点与数据符号（PO 账单、外汇快表、`api-gateway` 运维周报、云成本优化单），每阶含 4 关固定底稿 + 1 关防背诵随机测验；支持宽进严星与自由跳阶。
+- **自洽的 7 阶 35 关主线 + 金融拓展书袋**：主线全程贴合森林邮局世界观，正交递增训练维度——从基准行（`asdfjkl;`）、全字母短词、简单短句，到溪谷修桥与弱频字母（`j/z/q/x/k`）、灯塔长信（550–900 字符耐力）、集市动物对白（高密度引号标点）以及钟楼分拣机检修日志/邮资账单/邮票盘点（数字符号）；每阶含 4 关固定信件 + 1 关防背诵随机测验，支持宽进严星与自由跳阶。想练更硬核的英文长文，可随时切入内置 100 篇金融研报或 B 模式自定义导入。
 - **诚实统计复盘**：保留**首次击键准确率**（退格修正不抹除初错记录），单独计算**同篇配对熟稿差**、近 24 轮速度趋势、错键 Top 10、易错 Bigram Top 8 与 `Shift` 漏按率。
 - **B 模式自定义语料工作台**：与内置 100 篇金融研报统一为「书袋 / 文库包」视图，支持粘贴或读取 UTF-8 `.txt` / `.md`、无损排版归一化、可选 Markdown 去噪、非 ASCII 检测与 3 种一键修复、保护常见缩写与小数点的句界智能切分（短 / 标准 / 长 3 档）、预览区原地编辑/拆分/合并以及 JSON 备份导入导出。
 

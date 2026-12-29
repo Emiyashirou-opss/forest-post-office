@@ -1,5 +1,5 @@
 import type { LevelDef } from '../core/types';
-import { V2_SELECTED_PASSAGES } from './v2SelectedPassages';
+import { FOREST_MAIN_PASSAGES } from './forestMainPassages';
 
 const ORIGINAL_LEVELS: readonly LevelDef[] = [
   // Stage 0: Home Row (strictly a, s, d, f, j, k, l and space, lowercase, no punct, 12-20 words)
@@ -195,11 +195,11 @@ const ORIGINAL_LEVELS: readonly LevelDef[] = [
   },
 ];
 
-function buildMigratedStage(
+function buildForestStage(
   stageId: number,
   passages: readonly { title: string; text: string; zh: string; cat: string }[],
   gameTitles: readonly [string, string, string, string, string],
-  stealthStreamTitle: string,
+  stealthTitles: readonly [string, string, string, string, string],
   sourceTag: 'weak' | 'long' | 'general' | 'data',
   streamOpts: NonNullable<LevelDef['streamOpts']>
 ): LevelDef[] {
@@ -209,7 +209,7 @@ function buildMigratedStage(
     order: idx + 1,
     kind: 'fixed',
     gameTitle: gameTitles[idx],
-    stealthTitle: p.title,
+    stealthTitle: stealthTitles[idx],
     text: p.text,
     zh: p.zh,
     sourceTag,
@@ -220,7 +220,7 @@ function buildMigratedStage(
     order: 5,
     kind: 'stream',
     gameTitle: gameTitles[4],
-    stealthTitle: stealthStreamTitle,
+    stealthTitle: stealthTitles[4],
     streamOpts,
   });
   return fixed;
@@ -228,11 +228,11 @@ function buildMigratedStage(
 
 export const LEVELS: readonly LevelDef[] = [
   ...ORIGINAL_LEVELS,
-  ...buildMigratedStage(
+  ...buildForestStage(
     3,
-    V2_SELECTED_PASSAGES.stage3,
-    ['广场爵士乐队', '拼图与问答夜', '香料抽屉秘方', '野外动物速写', '桥头随机测验'],
-    '3.5 弱频字母抽检流',
+    FOREST_MAIN_PASSAGES.stage3,
+    ['桥头爵士野餐', '修桥工具盘点', '香料果酱邮包', '河谷速写本', '桥头随机测验'],
+    ['3.1 弱频校核 A', '3.2 弱频校核 B', '3.3 弱频校核 C', '3.4 弱频校核 D', '3.5 弱频字母抽检流'],
     'weak',
     {
       length: 48,
@@ -244,11 +244,11 @@ export const LEVELS: readonly LevelDef[] = [
       diff: 'medium',
     }
   ),
-  ...buildMigratedStage(
+  ...buildForestStage(
     4,
-    V2_SELECTED_PASSAGES.stage4,
-    ['铁路与标准时', '步行尺度街道', '同行评议观察', '长篇论证阅读', '灯塔随机测验'],
-    '4.5 长稿耐力抽检流',
+    FOREST_MAIN_PASSAGES.stage4,
+    ['雾夜灯塔日志', '旧邮路石阶记', '远港老友回信', '寄往北林的长信', '灯塔随机测验'],
+    ['4.1 长稿审阅 A', '4.2 长稿审阅 B', '4.3 长稿审阅 C', '4.4 长稿审阅 D', '4.5 长稿耐力抽检流'],
     'long',
     {
       length: 105,
@@ -260,11 +260,11 @@ export const LEVELS: readonly LevelDef[] = [
       diff: 'medium',
     }
   ),
-  ...buildMigratedStage(
+  ...buildForestStage(
     5,
-    V2_SELECTED_PASSAGES.stage5,
-    ['周日搬家对话', '东站晚点列车', '跨时区电话', '候诊室闲聊', '集市随机测验'],
-    '5.5 高标点对话抽检流',
+    FOREST_MAIN_PASSAGES.stage5,
+    ['集市错送包裹', '末班邮车急讯', '山那边来信', '雨夜茶摊闲聊', '集市随机测验'],
+    ['5.1 对话校录 A', '5.2 对话校录 B', '5.3 对话校录 C', '5.4 对话校录 D', '5.5 高标点对话抽检流'],
     'general',
     {
       length: 55,
@@ -276,11 +276,11 @@ export const LEVELS: readonly LevelDef[] = [
       diff: 'medium',
     }
   ),
-  ...buildMigratedStage(
+  ...buildForestStage(
     6,
-    V2_SELECTED_PASSAGES.stage6,
-    ['采购账单核验', '外汇收盘快表', '发布运维周报', '云成本优化单', '工坊随机测验'],
-    '6.5 数据符号抽检流',
+    FOREST_MAIN_PASSAGES.stage6,
+    ['邮资木料账单', '全年邮票盘点', '分拣机检修单', '七站班车时刻', '工坊随机测验'],
+    ['6.1 数据核对 A', '6.2 数据核对 B', '6.3 数据核对 C', '6.4 数据核对 D', '6.5 数据符号抽检流'],
     'data',
     {
       length: 50,

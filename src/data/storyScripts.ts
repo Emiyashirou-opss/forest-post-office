@@ -296,7 +296,7 @@ export const STORY_SCRIPTS: readonly LevelDialogueScript[] = [
       { speaker: 'otter', text: '喂，帽子歪啦！新来的邮差？这桥板我刚换完，可别踩漏了。', emotion: 'alert' },
       { speaker: 'tuantuan', text: '嘿嘿，嘟嘟师父你好！我来找掉在溪边的第四个邮袋。', emotion: 'happy' },
       { speaker: 'otter', text: '算你走运，邮袋卡在桥墩边被我捞上来了。不过里面的稿子净是 q、z、x、j、k 这些刁钻字母！', emotion: 'think' },
-      { speaker: 'otter', text: '加上句中还有专有名词大写，可不是刚才玩短句那么轻松——先打一封爵士广场让我瞧瞧真本事。', emotion: 'sparkle' },
+      { speaker: 'otter', text: '加上句中还有专有名词大写，可不是刚才玩短句那么轻松——先打一封桥头爵士野餐让我瞧瞧真本事。', emotion: 'sparkle' },
       { speaker: 'tuantuan', text: '正想活动一下无名指和小指呢，放马过来吧！', emotion: 'happy' },
     ],
     outro: [
@@ -309,40 +309,40 @@ export const STORY_SCRIPTS: readonly LevelDialogueScript[] = [
     levelId: 's3-l2',
     npc: 'otter',
     intro: [
-      { speaker: 'otter', text: '第二封是拼图问答夜的记事，连 Quinn 的首字母都得记得按 Shift。', emotion: 'think' },
-      { speaker: 'tuantuan', text: '看我一格一格把拼图严丝合缝卡进去！', emotion: 'sparkle' },
+      { speaker: 'otter', text: '第二封是我的修桥工具盘点单，六十颗镀锌螺栓和六角扳手可别数花眼。', emotion: 'think' },
+      { speaker: 'tuantuan', text: '看我把每一颗螺母和字母都严丝合缝对上！', emotion: 'sparkle' },
     ],
     outro: [
       { speaker: 'otter', text: '咔哒——严丝合缝，比我锯的榫卯还齐整。', emotion: 'happy' },
       { speaker: 'tuantuan', text: '哈哈，夸人越来越顺口啦。', emotion: 'happy' },
     ],
-    failLine: { speaker: 'otter', text: '那块边角料确实别扭，放慢半拍就能卡准。', emotion: 'think' },
+    failLine: { speaker: 'otter', text: '那把六角扳手确实别扭，放慢半拍就能卡准。', emotion: 'think' },
   },
   {
     levelId: 's3-l3',
     npc: 'otter',
     intro: [
-      { speaker: 'otter', text: '这封是主厨 Rafael 的香料清单，zucchini 和 juniper 可别拼花眼。', emotion: 'alert' },
-      { speaker: 'tuantuan', text: '鼻尖好像都闻到烤松子和黑胡椒香了！', emotion: 'happy' },
+      { speaker: 'otter', text: '这封是面包师 Quinn 的香料果酱邮包单，quince 和 juniper 可别拼花眼。', emotion: 'alert' },
+      { speaker: 'tuantuan', text: '鼻尖好像都闻到生姜汽水和榅桲果冻香了！', emotion: 'happy' },
     ],
     outro: [
-      { speaker: 'otter', text: '连引号和撇号也没漏，不错不错，值得赏你颗鱼干薄荷糖。', emotion: 'heart' },
+      { speaker: 'otter', text: '连冒号和撇号也没漏，不错不错，值得赏你颗鱼干薄荷糖。', emotion: 'heart' },
       { speaker: 'tuantuan', text: '谢谢——等等，薄荷糖怎么还有鱼干味？', emotion: 'alert' },
     ],
-    failLine: { speaker: 'otter', text: '手滑撒了点胡椒而已，擦干净再抄一遍吧。', emotion: 'think' },
+    failLine: { speaker: 'otter', text: '手滑撒了点封蜡而已，擦干净再抄一遍吧。', emotion: 'think' },
   },
   {
     levelId: 's3-l4',
     npc: 'otter',
     intro: [
-      { speaker: 'otter', text: '最后一篇是野外速写笔记，Felix 那家伙记的蜥蜴野兔名字一个比一个绕。', emotion: 'think' },
+      { speaker: 'otter', text: '最后一篇是我等桥板漆干时画的河谷速写本，翠鸟、小狐狸和拉链背包全在里头。', emotion: 'think' },
       { speaker: 'tuantuan', text: '小指热身完毕，稳稳拿下！', emotion: 'sparkle' },
     ],
     outro: [
       { speaker: 'otter', text: '行啊，弱频字母敲得哒哒响，听得我都想多敲两颗铆钉。', emotion: 'happy' },
       { speaker: 'tuantuan', text: '就差桥头随机抽检啦！', emotion: 'sparkle' },
     ],
-    failLine: { speaker: 'otter', text: '别慌，荒漠路本来就颠，降点速就能稳过去。', emotion: 'think' },
+    failLine: { speaker: 'otter', text: '别慌，急流边的石路本来就颠，降点速就能稳过去。', emotion: 'think' },
   },
   {
     levelId: 's3-l5',
@@ -373,8 +373,8 @@ export const STORY_SCRIPTS: readonly LevelDialogueScript[] = [
       { speaker: 'tuantuan', text: '目光预瞄！原来这就像在海上看灯塔导航。', emotion: 'happy' },
     ],
     outro: [
-      { speaker: 'seagull', text: '平稳靠岸。你连八百多字的铁路标准时故事都没乱呼吸呢。', emotion: 'sparkle' },
-      { speaker: 'tuantuan', text: '敲着敲着竟然真的看进故事里了！', emotion: 'heart' },
+      { speaker: 'seagull', text: '平稳靠岸。这么厚一篇雾夜灯塔日志，你连呼吸都没乱呢。', emotion: 'sparkle' },
+      { speaker: 'tuantuan', text: '敲着敲着竟然真的看见暖黄灯火扫过海雾了！', emotion: 'heart' },
     ],
     failLine: { speaker: 'seagull', text: '长航线不用一蹴而就，放松肩膀，稳住巡航速度再启程吧。', emotion: 'heart' },
   },
@@ -382,7 +382,7 @@ export const STORY_SCRIPTS: readonly LevelDialogueScript[] = [
     levelId: 's4-l2',
     npc: 'seagull',
     intro: [
-      { speaker: 'seagull', text: '这封聊的是按步行速度设计的街道——刚好提醒我们打字也要有散步的耐心。', emotion: 'happy' },
+      { speaker: 'seagull', text: '这封记的是通往灯塔的旧石阶——刚好提醒我们打字也要有散步的耐心。', emotion: 'happy' },
       { speaker: 'tuantuan', text: '那我就迈开稳健的步伐出发啦。', emotion: 'sparkle' },
     ],
     outro: [
@@ -395,7 +395,7 @@ export const STORY_SCRIPTS: readonly LevelDialogueScript[] = [
     levelId: 's4-l3',
     npc: 'seagull',
     intro: [
-      { speaker: 'seagull', text: '港口吹来的信里写着同行评议的小悖论，句子绕一点，留神看清尾缀。', emotion: 'think' },
+      { speaker: 'seagull', text: '对岸老港寄来的回信写满了几十年护信的经验，留神看清长句尾缀。', emotion: 'think' },
       { speaker: 'tuantuan', text: '没问题，我把望远镜擦亮盯着呢！', emotion: 'happy' },
     ],
     outro: [
@@ -408,8 +408,8 @@ export const STORY_SCRIPTS: readonly LevelDialogueScript[] = [
     levelId: 's4-l4',
     npc: 'seagull',
     intro: [
-      { speaker: 'seagull', text: '这篇正讲“学会阅读长论证”，跟你眼下做的事真是绝配。', emotion: 'happy' },
-      { speaker: 'tuantuan', text: '用手指读完这封压轴长信！', emotion: 'sparkle' },
+      { speaker: 'seagull', text: '这篇聊的是为什么长信值得慢慢写——跟你眼下的耐力训练真是绝配。', emotion: 'happy' },
+      { speaker: 'tuantuan', text: '用手指读完这封寄往北林的压轴长信！', emotion: 'sparkle' },
     ],
     outro: [
       { speaker: 'seagull', text: '你已经能稳稳驾驭八百字的长段航程咯。', emotion: 'heart' },
@@ -443,7 +443,7 @@ export const STORY_SCRIPTS: readonly LevelDialogueScript[] = [
       { speaker: 'tuantuan', text: '唔哇，橙子掌柜说话怎么自带双引号和感叹号的啊！', emotion: 'alert' },
       { speaker: 'fox', text: '嘿嘿，欢迎来到全森林最喧闹的回声集市！第六个邮袋就在我摊位后头——', emotion: 'happy' },
       { speaker: 'fox', text: '不过里面全是火热的对白：引号、问号、叹号、撇号和破折号满天飞，小指和 Shift 得忙翻咯！', emotion: 'sparkle' },
-      { speaker: 'tuantuan', text: '看键盘亮起的橙色 Shift 就不会慌！先接下这封周日搬家对话！', emotion: 'happy' },
+      { speaker: 'tuantuan', text: '看键盘亮起的橙色 Shift 就不会慌！先接下这封集市错送包裹的对白！', emotion: 'happy' },
     ],
     outro: [
       { speaker: 'fox', text: '“天哪！她的引号一个都没打歪！”——掌声有请小邮差！', emotion: 'sparkle' },
@@ -455,40 +455,40 @@ export const STORY_SCRIPTS: readonly LevelDialogueScript[] = [
     levelId: 's5-l2',
     npc: 'fox',
     intro: [
-      { speaker: 'fox', text: '这封可是东站晚点列车的急讯，里头藏着时间冒号和一串焦急的问话！', emotion: 'alert' },
-      { speaker: 'tuantuan', text: '赶火车讲究快准稳，看我的！', emotion: 'sparkle' },
+      { speaker: 'fox', text: '这封可是末班特快邮车的急讯，里头藏着时间冒号和一串焦急的问话！', emotion: 'alert' },
+      { speaker: 'tuantuan', text: '赶邮车讲究快准稳，看我的！', emotion: 'sparkle' },
     ],
     outro: [
-      { speaker: 'fox', text: '赶在车门叮咚响之前稳稳送上站台啦！', emotion: 'happy' },
+      { speaker: 'fox', text: '赶在铜铃叮当响之前稳稳送上站台啦！', emotion: 'happy' },
       { speaker: 'tuantuan', text: '心跳都跟着剧情加快了一拍！', emotion: 'happy' },
     ],
-    failLine: { speaker: 'fox', text: '下一班车马上进站，盯准冒号和引号再冲一次！', emotion: 'think' },
+    failLine: { speaker: 'fox', text: '下一班邮车马上进站，盯准冒号和引号再冲一次！', emotion: 'think' },
   },
   {
     levelId: 's5-l3',
     npc: 'fox',
     intro: [
-      { speaker: 'fox', text: '跨时区给妈妈打电话啦——别漏掉撇号和感叹号里的牵挂哟。', emotion: 'heart' },
-      { speaker: 'tuantuan', text: '“记得吃真正的蔬菜，别光吃泡面！”这句我肯定敲得最准！', emotion: 'happy' },
+      { speaker: 'fox', text: '猫头鹰奶奶在传声筒里问山那边的风向呢——别漏掉撇号和感叹号里的牵挂哟。', emotion: 'heart' },
+      { speaker: 'tuantuan', text: '“记得喝热汤，别光啃脆饼干！”这句我肯定敲得最准！', emotion: 'happy' },
     ],
     outro: [
       { speaker: 'fox', text: '听得我都想给山那头的狐狸妈妈寄一筐果酱了。', emotion: 'heart' },
       { speaker: 'tuantuan', text: '高密度标点好像也有自己的温暖韵律呢。', emotion: 'sparkle' },
     ],
-    failLine: { speaker: 'fox', text: '信号滋啦啦了一下而已，重拨再聊一遍就好！', emotion: 'think' },
+    failLine: { speaker: 'fox', text: '传声筒风声大了点而已，重拨再聊一遍就好！', emotion: 'think' },
   },
   {
     levelId: 's5-l4',
     npc: 'fox',
     intro: [
-      { speaker: 'fox', text: '候诊室里那位大叔还在吐槽第 14 页填字游戏呢，快帮他把原话抄完！', emotion: 'happy' },
+      { speaker: 'fox', text: '茶摊雨棚下那位老獾还在吐槽第 14 道谜题呢，快帮他把原话抄完！', emotion: 'happy' },
       { speaker: 'tuantuan', text: '双连破折号和引号，准备接招！', emotion: 'sparkle' },
     ],
     outro: [
       { speaker: 'fox', text: '哈哈，标点节奏踩得比集市铜铃还脆！', emotion: 'sparkle' },
       { speaker: 'tuantuan', text: '只剩集市收官的随机对白狂潮啦！', emotion: 'alert' },
     ],
-    failLine: { speaker: 'fox', text: '第 14 页确实难缠，喘口气再来一回合！', emotion: 'think' },
+    failLine: { speaker: 'fox', text: '第 14 道谜题确实难缠，喘口气再来一回合！', emotion: 'think' },
   },
   {
     levelId: 's5-l5',
@@ -519,7 +519,7 @@ export const STORY_SCRIPTS: readonly LevelDialogueScript[] = [
       { speaker: 'tuantuan', text: '数字排和符号键全员就位，保证一丝不差！', emotion: 'happy' },
     ],
     outro: [
-      { speaker: 'badger', text: '……不错。$41,264.50 一分不差，连 @ 邮箱和 # 编号都对上了。', emotion: 'sparkle' },
+      { speaker: 'badger', text: '……不错。$420.50 一分不差，连 @ 邮箱和 # 编号都对上了。', emotion: 'sparkle' },
       { speaker: 'tuantuan', text: '钟楼好像轻轻响了一声“咔嗒”！', emotion: 'happy' },
     ],
     failLine: { speaker: 'badger', text: '齿轮对不准会冒火花。盯着上方数字键区提示，稳扎稳打重算一遍。', emotion: 'think' },
@@ -528,7 +528,7 @@ export const STORY_SCRIPTS: readonly LevelDialogueScript[] = [
     levelId: 's6-l2',
     npc: 'badger',
     intro: [
-      { speaker: 'badger', text: '这是全球收盘汇率快表，斜杠、小数点和涨跌符号挤在一块，别眨眼。', emotion: 'think' },
+      { speaker: 'badger', text: '这是工坊收盘的邮票盘点单，斜杠、小数点和涨跌符号挤在一块，别眨眼。', emotion: 'think' },
       { speaker: 'tuantuan', text: '小数点和百分号，交给我稳稳落位！', emotion: 'sparkle' },
     ],
     outro: [
@@ -541,11 +541,11 @@ export const STORY_SCRIPTS: readonly LevelDialogueScript[] = [
     levelId: 's6-l3',
     npc: 'badger',
     intro: [
-      { speaker: 'badger', text: '运维周报里全是版本号 v2.14.3 和毫秒延迟数据，分拣机就靠这份日志点火。', emotion: 'alert' },
-      { speaker: 'tuantuan', text: '收到，准备核验第 412 号发布单！', emotion: 'happy' },
+      { speaker: 'badger', text: '检修单里全是版本号 v2.14.3 和弹簧刻度，分拣机就靠这份日志点火。', emotion: 'alert' },
+      { speaker: 'tuantuan', text: '收到，准备核验第 412 号检修单！', emotion: 'happy' },
     ],
     outro: [
-      { speaker: 'badger', text: '“零回滚！”——听见了吗，主齿轮已经咬合上了！', emotion: 'sparkle' },
+      { speaker: 'badger', text: '“零卡齿！”——听见了吗，主齿轮已经咬合上了！', emotion: 'sparkle' },
       { speaker: 'tuantuan', text: '太酷了！离全森林通邮就差两步！', emotion: 'heart' },
     ],
     failLine: { speaker: 'badger', text: '日志校验未通过，深呼吸重新输入一次即可。', emotion: 'think' },
@@ -554,7 +554,7 @@ export const STORY_SCRIPTS: readonly LevelDialogueScript[] = [
     levelId: 's6-l4',
     npc: 'badger',
     intro: [
-      { speaker: 'badger', text: '最后一封固定账单是云成本优化单，敲完就能拉下分拣机总闸测试了。', emotion: 'think' },
+      { speaker: 'badger', text: '最后一封固定账单是十月维护与班车时刻表，敲完就能拉下分拣机总闸测试了。', emotion: 'think' },
       { speaker: 'tuantuan', text: '最后一道工序，全神贯注！', emotion: 'sparkle' },
     ],
     outro: [

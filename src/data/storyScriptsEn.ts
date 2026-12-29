@@ -204,7 +204,7 @@ export const STORY_SCRIPTS_EN: Record<string, LocalizedDialogueText> = {
       'Hey, your cap is crooked! New courier? I just swapped these planks — watch your step.',
       'Hehe, hi Master Dudu! I am looking for the fourth postbag by the brook.',
       'Lucky you, I fished it out from behind the pier. Trouble is, it is packed with sneaky q, z, x, j, and k words!',
-      'Plus mid-sentence proper nouns. Tougher than little memos — start with the jazz plaza draft and show me.',
+      'Plus mid-sentence proper nouns. Tougher than little memos — start with the bridge jazz picnic draft and show me.',
       'My ring fingers and pinkies could use the stretch — bring it on!',
     ],
     outro: [
@@ -215,36 +215,36 @@ export const STORY_SCRIPTS_EN: Record<string, LocalizedDialogueText> = {
   },
   's3-l2': {
     intro: [
-      'Second note is about puzzle and quiz night — do not forget Shift on Quinn.',
-      'Watch me click every piece into place!',
+      'Second note is my bridge toolbox inventory — sixty zinc bolts and one sneaky hex key.',
+      'Watch me match every nut and letter right into place!',
     ],
     outro: [
       'Clack! Fits tighter than my own mortise-and-tenon joints.',
       'Haha, compliments are getting easier for you!',
     ],
-    failLine: 'That corner piece is fiddly — slow half a beat and it slots right in.',
+    failLine: 'That hex key is fiddly — slow half a beat and it slots right in.',
   },
   's3-l3': {
     intro: [
-      'This one is Chef Rafael\'s spice list. Watch your eyes on zucchini and juniper.',
-      'I can practically smell toasted pine nuts and black pepper!',
+      'This one is Baker Quinn\'s jam and spice parcel. Watch your eyes on quince and juniper.',
+      'I can practically smell ginger fizz and toasted tarts!',
     ],
     outro: [
-      'Caught every quote and apostrophe too. Here, earn yourself a dried-fish mint.',
+      'Caught every colon and apostrophe too. Here, earn yourself a dried-fish mint.',
       'Thanks — wait, why does a mint taste like dried fish?!',
     ],
-    failLine: 'Just spilled a pinch of pepper — wipe the page clean and copy it again.',
+    failLine: 'Just dripped a drop of sealing wax — wipe the page clean and copy it again.',
   },
   's3-l4': {
     intro: [
-      'Last fixed sheet: wildlife field notes. Felix names lizards and hares like tongue twisters.',
+      'Last fixed sheet: my creekside sketchbook from while the plank paint dried — kingfisher, fox kit, and canvas pack.',
       'Pinkies warmed up — ready to reel it in!',
     ],
     outro: [
       'Not bad! Those rare keys clicked so crisply I feel like driving two more rivets.',
       'Just the bridge random check left!',
     ],
-    failLine: 'Desert trails are bumpy — ease your pace and roll straight through.',
+    failLine: 'The rocky rapids trail is bumpy — ease your pace and roll straight through.',
   },
   's3-l5': {
     intro: [
@@ -271,14 +271,14 @@ export const STORY_SCRIPTS_EN: Record<string, LocalizedDialogueText> = {
       'Looking ahead! Just like navigating by lighthouse beam!',
     ],
     outro: [
-      'Smooth docking. Eight hundred characters of railroad time history, and your breathing stayed calm.',
-      'Halfway through, I actually got swept right into the story!',
+      'Smooth docking. A full foggy-tower log, and your breathing stayed completely calm.',
+      'Halfway through, I could practically see the warm amber beam sweeping the mist!',
     ],
     failLine: 'Long voyages are not sprints. Drop your shoulders, cruise steadily, and set sail again.',
   },
   's4-l2': {
     intro: [
-      'This letter discusses streets built for walking speed — a neat reminder to keep a strolling pace.',
+      'This note traces the old stone steps up to the tower — a neat reminder to keep a walking pace.',
       'Then I will step out steady and calm.',
     ],
     outro: [
@@ -289,19 +289,19 @@ export const STORY_SCRIPTS_EN: Record<string, LocalizedDialogueText> = {
   },
   's4-l3': {
     intro: [
-      'A harbor dispatch about peer review\'s curious blind spots. Watch the word endings through the twisty clauses.',
+      'A reply from the harbor postmaster across the bay, packed with decades of careful sorting habits.',
       'Spyglass polished and locked on!',
     ],
     outro: [
-      'Shipshape — not even the toughest polysyllables splashed a drop.',
+      'Shipshape — not even the toughest long words splashed a drop.',
       'One last long letter left in this stack!',
     ],
     failLine: 'When fog rolls in, cut your speed slightly and read through calmly.',
   },
   's4-l4': {
     intro: [
-      'This essay is literally about learning to read long arguments — tailor-made for right now.',
-      'Time to read the grand finale right through my fingertips!',
+      'This letter is about why long notes are worth writing slowly — tailor-made for right now.',
+      'Time to read the winter letter north right through my fingertips!',
     ],
     outro: [
       'You can officially steer an eight-hundred-character passage with poise.',
@@ -331,7 +331,7 @@ export const STORY_SCRIPTS_EN: Record<string, LocalizedDialogueText> = {
       'Whoa, Citrus — do you actually speak in quotation marks and exclamation points?!',
       'Hehe, welcome to the loudest square in the forest! The sixth postbag sits right behind my stall —',
       'Packed to the brim with lively chatter: quotes, questions, bangs, apostrophes, and dashes flying everywhere!',
-      'Follow the glowing orange Shift key and stay cool! Bring on the Sunday moving dialogue!',
+      'Follow the glowing orange Shift key and stay cool! Bring on the mixed-up market crates!',
     ],
     outro: [
       '"My stars! Not a single crooked quote!" — Give it up for the little courier!',
@@ -341,36 +341,36 @@ export const STORY_SCRIPTS_EN: Record<string, LocalizedDialogueText> = {
   },
   's5-l2': {
     intro: [
-      'Urgent note on a delayed East Station train — watch the time colons and impatient questions!',
-      'Catching trains means fast, sharp, and steady!',
+      'Urgent note on the last express mail cart — watch the time colons and impatient questions!',
+      'Catching the mail cart means fast, sharp, and steady!',
     ],
     outro: [
-      'Delivered right before the doors chimed shut!',
+      'Delivered right before the brass bell chimed!',
       'My heart actually sped up reading that one!',
     ],
-    failLine: 'Next train pulls in soon — lock onto the colons and quotes and run it again!',
+    failLine: 'Next cart pulls in soon — lock onto the colons and quotes and run it again!',
   },
   's5-l3': {
     intro: [
-      'Calling Mom across time zones — do not miss the warmth inside those apostrophes and exclamation marks.',
-      '"Eat real vegetables, not just instant noodles!" I will type that line extra carefully!',
+      'Grandma Owl is calling over the speaking tube — do not miss the warmth inside those apostrophes and bangs.',
+      '"Drink hot broth, not just crunchy biscuits!" I will type that line extra carefully!',
     ],
     outro: [
       'Makes me want to ship a basket of jam home to Mama Fox across the ridge.',
       'Dense punctuation has a cozy rhythm of its own.',
     ],
-    failLine: 'Just a touch of static on the line — redial and chat again!',
+    failLine: 'Just a gust through the tube — redial and chat again!',
   },
   's5-l4': {
     intro: [
-      'The fellow in the waiting room is still griping about clue 14 — help transcribe every last word!',
+      'The old badger under the tea stall awning is still griping about riddle fourteen — transcribe every word!',
       'Double dashes and quotation marks — bring them on!',
     ],
     outro: [
       'Haha, crisper than our market brass bells!',
       'Only the market\'s random chatter rush left!',
     ],
-    failLine: 'Clue 14 really is stubborn — catch your breath and give it another round!',
+    failLine: 'Riddle fourteen really is stubborn — catch your breath and give it another round!',
   },
   's5-l5': {
     intro: [
@@ -397,14 +397,14 @@ export const STORY_SCRIPTS_EN: Record<string, LocalizedDialogueText> = {
       'Number row and symbol keys reporting for duty — zero errors!',
     ],
     outro: [
-      '...Clean. $41,264.50 to the cent, plus every @ email and # tag matched.',
+      '...Clean. $420.50 to the cent, plus every @ email and # ledger tag matched.',
       'I think the clocktower just clicked awake!',
     ],
     failLine: 'Misaligned gears throw sparks. Follow the top-row hints and recalculate steadily.',
   },
   's6-l2': {
     intro: [
-      'Global FX closing sheet — slashes, decimals, and sign marks packed elbow to elbow. Do not blink.',
+      'Shop close stamp stock sheet — slashes, decimals, and sign marks packed elbow to elbow. Do not blink.',
       'Decimals and percent signs landing right on mark!',
     ],
     outro: [
@@ -415,18 +415,18 @@ export const STORY_SCRIPTS_EN: Record<string, LocalizedDialogueText> = {
   },
   's6-l3': {
     intro: [
-      'Ops summary packed with v2.14.3 tags and millisecond latency. The sorter ignites off this log.',
-      'Roger — verifying release log #412!',
+      'Repair sheet packed with v2.14.3 tags and spring gauges. The sorter ignites off this log.',
+      'Roger — verifying repair log #412!',
     ],
     outro: [
-      '"Zero rollbacks!" — Hear that? The main gears just meshed!',
+      '"Zero jams!" — Hear that? The main gears just meshed!',
       'Awesome! Two steps left until the whole forest has mail again!',
     ],
     failLine: 'Log checksum failed. Breathe steady and enter it once more.',
   },
   's6-l4': {
     intro: [
-      'Final fixed sheet: cloud cost memo. Clear this and we throw the sorter\'s master breaker.',
+      'Final fixed sheet: October upkeep budget and route schedule. Clear this and we throw the master breaker.',
       'Final pass — total focus!',
     ],
     outro: [
