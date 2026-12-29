@@ -51,7 +51,14 @@ import {
   saveCustomPacks,
   serializePacksBackup,
 } from './packsStorage';
-import { loadPersistedState, persistedReducer, savePersistedState, type SessionResult } from './state';
+import {
+  STORAGE_KEY,
+  loadPersistedState,
+  persistedReducer,
+  resolveInitialLanding,
+  savePersistedState,
+  type SessionResult,
+} from './state';
 
 export interface ActiveDialogueState {
   levelId: string;
@@ -123,7 +130,30 @@ export interface AppContextValue {
 const AppContext = createContext<AppContextValue | null>(null);
 
 export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const [persisted, setPersisted] = useState<PersistedState>(() => loadPersistedState(platformBridge));
+  const [initialBoot] = useState(() => {
+    const hasSavedState = platformBridge.loadRawState(STORAGE_KEY) !== null;
+    const loaded = loadPersistedState(platformBridge);
+    const landing = resolveInitialLanding(loaded, {
+      isDesktop: platformBridge.isDesktop,
+      hasSavedState,
+      search: typeof window !== 'undefined' ? window.location.search : '',
+      browserLanguage: typeof navigator !== 'undefined' ? navigator.language : undefined,
+    });
+    return {
+      persisted: {
+        ...loaded,
+        prefs: {
+          ...loaded.prefs,
+          locale: landing.locale,
+          blurGuard: landing.blurGuard,
+        },
+      },
+      skin: landing.skin,
+      activeView: landing.activeView,
+    };
+  });
+
+  const [persisted, setPersisted] = useState<PersistedState>(initialBoot.persisted);
   const persistedRef = useRef(persisted);
   persistedRef.current = persisted;
 
@@ -138,12 +168,8 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   const archivePacksRef = useRef(archivePacks);
   archivePacksRef.current = archivePacks;
 
-  const [skin, setSkinState] = useState<SkinId>(() =>
-    persisted.prefs.rememberSkin ? persisted.prefs.lastSkin : 'stealth'
-  );
-  const [activeView, setActiveView] = useState<ActiveView>(() =>
-    persisted.prefs.rememberSkin && persisted.prefs.lastSkin === 'game' ? 'title' : 'decoy'
-  );
+  const [skin, setSkinState] = useState<SkinId>(initialBoot.skin);
+  const [activeView, setActiveView] = useState<ActiveView>(initialBoot.activeView);
   const activeViewRef = useRef<ActiveView>(activeView);
   activeViewRef.current = activeView;
   const [lastResumeTarget, setLastResumeTarget] = useState<ResumeTarget | null>(null);

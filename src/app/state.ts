@@ -225,6 +225,50 @@ export function savePersistedState(bridge: PlatformBridge, state: PersistedState
   return bridge.saveRawState(STORAGE_KEY, JSON.stringify(trimmed));
 }
 
+export interface InitialLandingOptions {
+  isDesktop: boolean;
+  hasSavedState: boolean;
+  search?: string;
+  browserLanguage?: string;
+}
+
+export function resolveInitialLanding(
+  persisted: PersistedState,
+  opts: InitialLandingOptions
+): {
+  skin: SkinId;
+  activeView: ActiveView;
+  locale: Prefs['locale'];
+  blurGuard: boolean;
+} {
+  const params = new URLSearchParams(opts.search ?? '');
+  const modeParam = params.get('mode')?.toLowerCase();
+  const langParam = params.get('lang')?.toLowerCase();
+
+  let locale = persisted.prefs.locale;
+  if (langParam === 'en' || langParam === 'zh') {
+    locale = langParam;
+  } else if (!opts.isDesktop && !opts.hasSavedState && opts.browserLanguage) {
+    locale = opts.browserLanguage.toLowerCase().startsWith('zh') ? 'zh' : 'en';
+  }
+
+  let skin: SkinId;
+  if (modeParam === 'game') {
+    skin = 'game';
+  } else if (modeParam === 'office' || modeParam === 'stealth') {
+    skin = 'stealth';
+  } else if (opts.isDesktop || persisted.prefs.rememberSkin) {
+    skin = persisted.prefs.rememberSkin ? persisted.prefs.lastSkin : 'stealth';
+  } else {
+    // Web demo lands on Forest Post Office first unless user explicitly opted into stealth recall.
+    skin = 'game';
+  }
+
+  const activeView: ActiveView = skin === 'game' ? 'title' : 'decoy';
+  const blurGuard = !opts.isDesktop && !opts.hasSavedState ? false : persisted.prefs.blurGuard;
+  return { skin, activeView, locale, blurGuard };
+}
+
 export interface UIState {
   persisted: PersistedState;
   skin: SkinId;

@@ -131,17 +131,28 @@ export const GameTitleView: React.FC<GameTitleViewProps> = ({ onOpenCabinet }) =
           </div>
         </div>
 
-        <div className="gm-title-progress">
-          <PixelStar filled={totalStars > 0} size={14} />
-          <span>
-            {hasProgress
-              ? fmt(ts.progressLine, {
-                  stars: totalStars,
-                  max: maxStars,
-                  keepsakes: keepsakeCount,
-                })
-              : ts.freshLine}
-          </span>
+        <div className="gm-title-progress-row">
+          <div className="gm-title-progress">
+            <PixelStar filled={totalStars > 0} size={14} />
+            <span>
+              {hasProgress
+                ? fmt(ts.progressLine, {
+                    stars: totalStars,
+                    max: maxStars,
+                    keepsakes: keepsakeCount,
+                  })
+                : ts.freshLine}
+            </span>
+          </div>
+          <button
+            type="button"
+            className="gm-title-esc-hint"
+            onClick={() => setSkin('stealth', 'decoy')}
+            title={t.game.toOfficeTitle}
+          >
+            <PixelExit size={12} />
+            <span>{ts.escHint}</span>
+          </button>
         </div>
 
         <div className="gm-title-cta-wrap">

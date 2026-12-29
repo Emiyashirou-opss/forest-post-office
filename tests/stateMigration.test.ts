@@ -1,5 +1,11 @@
 import { describe, expect, it } from 'vitest';
-import { STORAGE_KEY, loadPersistedState, savePersistedState, createDefaultPersistedState } from '../src/app/state';
+import {
+  STORAGE_KEY,
+  createDefaultPersistedState,
+  loadPersistedState,
+  resolveInitialLanding,
+  savePersistedState,
+} from '../src/app/state';
 import { FINANCE_ARCHIVE } from '../src/data/financeArchive';
 import type { PlatformBridge } from '../src/platform/bridge';
 
@@ -116,5 +122,69 @@ describe('state persistence and legacy migration', () => {
     expect(reparsed.streamHistory).toHaveLength(20);
     expect(reparsed.recentRuns).toHaveLength(24);
     expect(reparsed.progress['s0-l1'].stars).toBe(3);
+  });
+
+  it('resolves initial landing safely for desktop vs web demo visitors', () => {
+    const fresh = createDefaultPersistedState();
+
+    // Desktop always defaults to stealth + blurGuard on unless rememberSkin=true.
+    expect(resolveInitialLanding(fresh, { isDesktop: true, hasSavedState: false })).toEqual({
+      skin: 'stealth',
+      activeView: 'decoy',
+      locale: 'zh',
+      blurGuard: true,
+    });
+
+    // Fresh web demo lands on Forest Post Office with blurGuard off and auto-locale.
+    expect(
+      resolveInitialLanding(fresh, {
+        isDesktop: false,
+        hasSavedState: false,
+        browserLanguage: 'en-US',
+      })
+    ).toEqual({
+      skin: 'game',
+      activeView: 'title',
+      locale: 'en',
+      blurGuard: false,
+    });
+
+    expect(
+      resolveInitialLanding(fresh, {
+        isDesktop: false,
+        hasSavedState: false,
+        browserLanguage: 'zh-CN',
+      })
+    ).toEqual({
+      skin: 'game',
+      activeView: 'title',
+      locale: 'zh',
+      blurGuard: false,
+    });
+
+    // Query params override skin and language explicitly.
+    expect(
+      resolveInitialLanding(fresh, {
+        isDesktop: false,
+        hasSavedState: true,
+        search: '?mode=office&lang=en',
+      })
+    ).toEqual({
+      skin: 'stealth',
+      activeView: 'decoy',
+      locale: 'en',
+      blurGuard: true,
+    });
+
+    // Returning web user who opted into remembering stealth keeps stealth.
+    const optedStealth = createDefaultPersistedState();
+    optedStealth.prefs.rememberSkin = true;
+    optedStealth.prefs.lastSkin = 'stealth';
+    expect(resolveInitialLanding(optedStealth, { isDesktop: false, hasSavedState: true })).toEqual({
+      skin: 'stealth',
+      activeView: 'decoy',
+      locale: 'zh',
+      blurGuard: true,
+    });
   });
 });

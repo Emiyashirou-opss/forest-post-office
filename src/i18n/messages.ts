@@ -74,6 +74,7 @@ export interface Messages {
       btnCabinet: string;
       progressLine: string;
       freshLine: string;
+      escHint: string;
     };
     map: {
       imgAlt: string;
@@ -630,6 +631,7 @@ export const MESSAGES: Record<Locale, Messages> = {
         btnCabinet: '信物柜',
         progressLine: '已收集 {stars} / {max} 星 · 信物 {keepsakes} / 7',
         freshLine: '7 座森林驿站 · 35 封英文信件等你寄出',
+        escHint: '按 Esc 秒切「办公文档」伪装',
       },
       map: {
         imgAlt: '森林邮路 16-bit 像素地图',
@@ -1197,6 +1199,7 @@ export const MESSAGES: Record<Locale, Messages> = {
         btnCabinet: 'Keepsakes',
         progressLine: '{stars} / {max} Stars · {keepsakes} / 7 Keepsakes',
         freshLine: '7 forest stations · 35 English letters await',
+        escHint: 'Press Esc for instant Office Mode disguise',
       },
       map: {
         imgAlt: 'Forest Post 16-bit pixel overworld map',
