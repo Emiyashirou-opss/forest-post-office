@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-preview/
+release/
+
+# Verification screenshots & temp files
+artifacts-verify/
+*.log
+*.local
+
+# Environment & secrets
+.env
+.env.*
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

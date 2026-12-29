@@ -1,0 +1,8 @@
+/* WOFF2-only face declaration to avoid bundling the redundant 1.47 MB .woff file. */
+@font-face {
+  font-family: 'Fusion Pixel 12px Monospaced SC';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url('@fontsource/fusion-pixel-12px-monospaced-sc/files/fusion-pixel-12px-monospaced-sc-latin-400-normal.woff2') format('woff2');
+}

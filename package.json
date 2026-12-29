@@ -1,0 +1,80 @@
+{
+  "name": "typing-journey",
+  "version": "1.0.0",
+  "description": "Forest Post Office / Macro Research Report dual-skin English typing trainer",
+  "author": "Emiyashirou-opss",
+  "private": true,
+  "type": "module",
+  "main": "electron/main.cjs",
+  "homepage": "./",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:preview": "vite build -c vite.singlefile.config.ts",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "migrate:v2": "node scripts/migrate-from-v2.mjs",
+    "desktop:dev": "npm run build && electron .",
+    "desktop:pack": "npm run build && electron-builder --win nsis --x64"
+  },
+  "build": {
+    "appId": "com.emiyashirou.typingjourney",
+    "productName": "Forest Post Office",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "build/icons/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "THIRD_PARTY_NOTICES.md",
+        "to": "THIRD_PARTY_NOTICES.md"
+      }
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icons/icon-game.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "森林邮局 · Forest Post",
+      "uninstallDisplayName": "森林邮局 · Forest Post Office",
+      "installerIcon": "build/icons/icon-game.ico",
+      "uninstallerIcon": "build/icons/icon-game.ico",
+      "installerHeaderIcon": "build/icons/icon-game.ico",
+      "artifactName": "ForestPostOffice-Setup-${version}.exe"
+    }
+  },
+  "dependencies": {
+    "@fontsource/fusion-pixel-12px-monospaced-sc": "^5.3.1",
+    "@fontsource/fusion-pixel-12px-proportional-sc": "^6.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0",
+    "vitest": "^3.0.5"
+  }
+}

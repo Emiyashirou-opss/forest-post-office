@@ -1,0 +1,100 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: 'Segoe UI', 'Microsoft YaHei UI', 'Microsoft YaHei', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+}
+
+/* Shared visually-hidden typing sink */
+.typing-sink-input {
+  position: fixed;
+  top: -100px;
+  left: -100px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Skin isolation tokens */
+.skin-stealth {
+  --st-brand: #2b579a;
+  --st-brand-hover: #1e4278;
+  --st-accent: #1f4e79;
+  --st-title-bg: #2b579a;
+  --st-title-fg: #ffffff;
+  --st-ribbon-bg: #f3f2f1;
+  --st-ribbon-border: #d2d0ce;
+  --st-desk-bg: #e6e7e9;
+  --st-paper-bg: #ffffff;
+  --st-ink: #222222;
+  --st-muted: #5f6368;
+  --st-line: #d9dde2;
+  --st-ok: #1f4e79;
+  --st-err: #b91c1c;
+  --st-err-bg: #fee2e2;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background: var(--st-desk-bg);
+  color: var(--st-ink);
+}
+
+.skin-stealth.theme-wps {
+  --st-brand: #2b6de9;
+  --st-brand-hover: #1c54c2;
+  --st-accent: #1d4ed8;
+  --st-title-bg: #f3f6fc;
+  --st-title-fg: #1f2937;
+  --st-ribbon-bg: #ffffff;
+  --st-ribbon-border: #e5e7eb;
+  --st-desk-bg: #f0f2f5;
+}
+
+.skin-game {
+  --gm-bg: #faf5ea;
+  --gm-bg-warm: #f3ead7;
+  --gm-card: #fffdf8;
+  --gm-ink: #2d312e;
+  --gm-muted: #686f68;
+  --gm-line: #e4dac5;
+  --gm-forest: #2f855a;
+  --gm-forest-soft: #e6f4ec;
+  --gm-sky: #3182ce;
+  --gm-sky-soft: #e8f2fc;
+  --gm-orange: #dd6b20;
+  --gm-orange-soft: #fff1e4;
+  --gm-gold: #d69e2e;
+  --gm-err: #c53030;
+  --gm-err-bg: #ffe5e5;
+  --gm-shadow: 0 8px 24px rgba(72, 58, 36, 0.08);
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background: radial-gradient(circle at 12% 8%, #fffaf0 0%, var(--gm-bg) 52%, var(--gm-bg-warm) 100%);
+  color: var(--gm-ink);
+}

@@ -1,0 +1,53 @@
+Forest Post Office (森林邮局 · 送信之旅)
+Copyright (c) 2026 Emiyashirou-opss. All rights reserved.
+
+LIMITED PERSONAL VIEW & PLAY LICENSE (NON-COMMERCIAL, NO REDISTRIBUTION)
+
+This notice governs the original source code, text, scripts, layout, and custom
+media assets created for Forest Post Office (collectively, the "Project"),
+excluding any third-party software or fonts listed in THIRD_PARTY_NOTICES.md.
+
+1. Permitted Uses
+   You are granted a free, non-exclusive, non-transferable, revocable license to:
+   - View and read the public source code of the Project for personal learning
+     and evaluation.
+   - Download and run official builds provided directly by the author (or build
+     the Project locally from source) for your own personal, non-commercial use.
+
+2. Prohibited Uses
+   Without prior written permission from the copyright holder, you may NOT:
+   - Sell, rent, license, monetize, or use the Project (in whole or in part) for
+     any commercial purpose, including paid services, ad-supported hosting, or
+     commercial bundling.
+   - Redistribute, re-upload, mirror, repackage, or publish installers, builds,
+     or modified versions of the Project to any third party or platform.
+   - Remove or obscure this notice or any copyright/attribution notices.
+
+3. Third-Party Components
+   Third-party libraries and fonts bundled with or referenced by the Project
+   (including Fusion Pixel Font under SIL Open Font License 1.1 and React under
+   the MIT License) remain subject to their own licenses. See
+   THIRD_PARTY_NOTICES.md for full license texts and notices.
+
+4. No Warranty
+   THE PROJECT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE PROJECT OR ITS USE.
+
+------------------------------------------------------------------------
+中文说明（仅供参考，如有歧义以上述英文条款为准）
+
+版权所有 (c) 2026 Emiyashirou-opss。保留所有权利。
+
+1. 允许用途：仅限个人学习/审阅公开源码，以及从作者官方渠道下载或自行本地
+   构建，用于个人非商业试玩与练习。
+2. 禁止用途：未经作者书面许可，不得出售、租赁、植入广告或用于任何商业目的；
+   不得向他人或第三方平台重新分发、搬运、镜像、二次打包或发布修改版安装包；
+   不得移除或篡改本声明与版权署名。
+3. 第三方组件：项目内嵌或依赖的第三方字体与开源库（如 SIL OFL-1.1 协议的
+   Fusion Pixel 字体、MIT 协议的 React 等）仍适用其各自原始许可证，详见
+   THIRD_PARTY_NOTICES.md。
+4. 免责声明：本项目按“原样”提供，不附带任何明示或默示担保；作者不对因使用
+   本项目产生的任何直接或间接损失承担责任。
